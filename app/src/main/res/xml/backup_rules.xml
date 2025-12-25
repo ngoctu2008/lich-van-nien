@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- TODO Remove the following "exclude" sections - they are there to solve
+         an issue with AGP 8.1.0 causing an obscure crash when restoring backups.
+         See https://issuetracker.google.com/issues/282119189 for details. -->
+    <exclude
+        domain="database"
+        path="." />
+    <exclude
+        domain="sharedpref"
+        path="." />
+</full-backup-content>
